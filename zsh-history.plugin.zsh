@@ -9,7 +9,7 @@ setopt \
     NO_BANG_HIST \
     SHARE_HISTORY
 
-mkdir -p ~/.history
+[[ -d ~/.history ]] || mkdir -p ~/.history
 
 HISTSIZE=11000
 SAVEHIST=10000
